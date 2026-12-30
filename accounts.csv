@@ -1,0 +1,9 @@
+account_id,account_name,seats,arr_usd,renewal_date,owner
+A001,NordFreight AG,40,240000,2027-02-13,owner2@company.example
+A002,GlobalParts Inc,25,150000,2027-07-18,owner3@company.example
+A003,AutoWerk GmbH,60,360000,2027-03-15,owner1@company.example
+A004,RetailMax,15,90000,2027-01-29,owner2@company.example
+A005,EuroLogistics SA,20,120000,2027-05-29,owner3@company.example
+A006,ChemCo plc,30,180000,2027-10-26,owner1@company.example
+A007,TruckLine Corp,50,300000,2027-02-28,owner2@company.example
+A008,Pacific Shipping,10,60000,2027-04-29,owner3@company.example

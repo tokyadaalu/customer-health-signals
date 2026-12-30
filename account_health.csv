@@ -1,0 +1,9 @@
+account_id,account_name,seats,arr_usd,renewal_date,owner,events_last_14d,events_prev_14d,avg_dau_14d,features_used_14d,usage_trend,seat_adoption,days_to_renewal,health_score,status,next_action
+A004,RetailMax,15,90000,2027-01-29,owner2@company.example,27,135,1.1,6,0.2,0.07,30,35.0,at_risk,URGENT: rescue before renewal
+A008,Pacific Shipping,10,60000,2027-04-29,owner3@company.example,42,32,1.5,2,1.31,0.15,120,59.0,at_risk,Plan adoption review
+A001,NordFreight AG,40,240000,2027-02-13,owner2@company.example,271,385,10.7,6,0.7,0.27,45,63.0,at_risk,URGENT: rescue before renewal
+A007,TruckLine Corp,50,300000,2027-02-28,owner2@company.example,355,414,14.1,6,0.86,0.28,60,69.0,watch,Check in with champion
+A005,EuroLogistics SA,20,120000,2027-05-29,owner3@company.example,284,317,12.1,6,0.9,0.6,150,89.0,healthy,No action
+A003,AutoWerk GmbH,60,360000,2027-03-15,owner1@company.example,908,916,35.8,6,0.99,0.6,75,92.0,healthy,No action
+A006,ChemCo plc,30,180000,2027-10-26,owner1@company.example,558,495,21.9,6,1.13,0.73,300,96.0,expand,Open expansion conversation
+A002,GlobalParts Inc,25,150000,2027-07-18,owner3@company.example,447,354,18.3,6,1.26,0.73,200,100.0,expand,Open expansion conversation
